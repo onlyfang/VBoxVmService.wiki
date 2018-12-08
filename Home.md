@@ -14,4 +14,4 @@ Known Issues:
 
 3. VBoxVmService, and all the VMs it started, are run as LOCAL SYSTEM user by default installation. This default setting should just work "out of box". If for some reason, you need to run it with other account, you can change the user it run as at Computer Management Console. 
 
-   If the user you use is not in Administrator group, you will need to make sure it has enough privilege to access DCOM Component. See discussion at https://sourceforge.net/p/vboxvmservice/support-requests/29/ for more information.
+   If the user you use is not in Administrator group, you will need to make sure it has enough privilege to access DCOM Component.
