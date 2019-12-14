@@ -9,7 +9,8 @@ Known Issues:
     * VboxVmService 5.0 will only work on VirtualBox 5.0.0 and later.
     * VboxVmService 5.1 will only work on VirtualBox 5.1.0 and later.
     * VboxVmService 5.2 will only work on VirtualBox 5.2.0 and later.
-    * **VboxVmService 6.0 will only work on VirtualBox 6.0.0 and later.**
+    * VboxVmService 6.0 will only work on VirtualBox 6.0.0 and later.
+    * **VboxVmService 6.1 will only work on VirtualBox 6.1.0 and later.**
 
 2. VirtualBox GUI and VBoxVmService can't run together. If you need to start VirtualBox GUI while VBoxVmService is running, refer to [[Runing VirtualBox GUI together with VBoxVmService]].
 
